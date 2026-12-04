@@ -22,7 +22,7 @@ public class Tutor {
     }
 
     public void mostrarDatos() {
-        System.out.println("Director Tecnico: " + Nombre);
+        System.out.println("Nombre: " + Nombre);
         System.out.println("Telefono: " + Telefono);
         System.out.println("Parentesco: " + Parentesco);
     }
